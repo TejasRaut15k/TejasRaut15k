@@ -14,22 +14,23 @@
 
 ## 🤖 About Me
 
-I'm a passionate robotics engineering student who believes in building things, not just studying them. I spend **12+ hours daily** on product development and dedicate focused time to engineering robust, industry-grade systems.
+Automation & Robotics Engineering undergraduate (**B.Tech, 2024–2028**, JSPM's RSCOE, Pune) focused on mechanical design, rapid prototyping, embedded hardware (`ESP32` / C++), and `ROS 2` / `Gazebo` simulation. I enjoy taking ideas from CAD and embedded PoCs to working physical products.
 
 > *"I don't claim to be the smartest person in the room, but I try to be the hardest working one."*
 
-### 💼 Professional Experience
+### 📍 Current Position
 
-* **BVNAB Technology (2+ Years & Ongoing)**
-  * Leading Additive Manufacturing and Rapid Prototyping.
-  * Designed and deployed **Industry-Grade Testing Kits**.
-  * Specialized in Sheet Metal design, BOM (Bill of Materials) making, and strategic planning.
-  * Extensively developed Proof of Concepts (POC) taking products from idea to reality.
-  * **Skills:** Team Management, Product Design, Embedded Systems, 3D Printing.
+* **Janatics Automation and Robotics Club (JARC), RSCOE** — *Public Relations Assistant* (`Sep 2025 – Present`)
+  * Supporting club communications, outreach, and robotics community activities.
 
-* **Alumni, Team Cipher (DD ROBOCON India)**
-  * Competed in international robotics competitions.
-  * Designed, prototyped, and deployed autonomous robot systems from scratch.
+### 💼 Past Experience
+
+* **BVNAB Intelligence** — *Mechanical R&D & Additive Manufacturing Lead / Embedded R&D Team Lead* (`Jan 2025 – 2026`)
+  * Led mechanical and embedded R&D teams across Autodesk Fusion 360 project kits, sheet-metal assemblies, and 3D-printed hardware.
+  * Planned mechanical & embedded BOMs, coordinated laser-cut manufacturing, and drove wiring, hardware bring-up, testing, and debugging.
+
+* **Alumni, Team Cipher (DD ROBOCON India)** — *Programming, Mechanical & Junior Team Member* (`Sep 2024 – Sep 2026`)
+  * Designed robot mechanisms in Fusion 360 & Creo, led chassis/drive integration, and worked on the ROS 2 & Gazebo stack.
 
 ---
 
@@ -59,6 +60,10 @@ I'm a passionate robotics engineering student who believes in building things, n
 
 ## 🚀 Featured Engineering Projects
 
+### 🎵 [SpotifyCharm Studio](https://github.com/TejasRaut15k/spotify-charm-studio) & [Spotify Back Charm](https://github.com/TejasRaut15k/spotify-back-charm)
+> ESP32 + 2.4" `240×320` ST7789 TFT Now Playing bag charm with **NimBLE wireless control** & offline Android PWA ([Live App](https://tejasraut15k.github.io/spotify-charm-studio/))  
+> Features hotspot switching, 7 Theme Packs + Custom Theme Builder, Standby Clock, PIN lock, and flicker-free `3.3V` power tuning.
+
 ### 🛡️ [Sonar Radar System](https://github.com/TejasRaut15k/sonar-radar-system)
 > Real-time sonar radar UI for robotics — ESP32 + Ultrasonic Sensor over WebSocket  
 > Military-grade dark theme with CRT effects, object tracking, proximity alerts, and distance histogram.
@@ -71,7 +76,7 @@ I'm a passionate robotics engineering student who believes in building things, n
 > **Perfect 40/40 Score Controller** for UR7e Robotic Arm waypoint navigation.  
 > OpenCV Ore Detection, Gazebo Simulation, and Singularity Mitigation algorithms.
 
-### ⚙️ Industry-Grade Testing Kits (BVNAB Technology)
+### ⚙️ Industry-Grade Testing Kits (BVNAB Intelligence)
 > **Proprietary Hardware**  
 > Designed and prototyped testing jigs and sheet metal enclosures from POC to final BOM.
 
